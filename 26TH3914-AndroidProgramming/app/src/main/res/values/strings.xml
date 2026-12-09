@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">MSSV Android Programming</string>
+    <string name="home_title">ANDROID PROGRAMMING</string>
+    <string name="start_button">BẮT ĐẦU</string>
+    <string name="welcome_message">Chào mừng đến với Android Programming!</string>
+</resources>
