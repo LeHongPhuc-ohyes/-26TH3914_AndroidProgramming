@@ -10,6 +10,7 @@ namespace Mẫu_test
         private void Form1_Load(object sender, EventArgs e)
         {
             print("hello")
+                "thầy thọ đẹp trai"
         }
     }
 }
