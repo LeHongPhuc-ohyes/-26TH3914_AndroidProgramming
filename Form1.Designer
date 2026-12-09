@@ -1,0 +1,214 @@
+namespace BaiTH2_1_26TH3914
+{
+    partial class Form1
+    {
+        private System.ComponentModel.IContainer? components = null;
+        private Label lblTieuDe = null!;
+        private Label lblMoTa = null!;
+        private Label lblSoA = null!;
+        private Label lblSoB = null!;
+        private TextBox txtSoA = null!;
+        private TextBox txtSoB = null!;
+        private Button btnTinhTong = null!;
+        private Button btnLamMoi = null!;
+        private Button btnThoat = null!;
+        private Label lblNhanKetQua = null!;
+        private Label lblKetQua = null!;
+        private Label lblPhepTinh = null!;
+        private Panel pnlKetQua = null!;
+        private Panel pnlHeader = null!;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+                components.Dispose();
+            base.Dispose(disposing);
+        }
+
+        private void InitializeComponent()
+        {
+            lblTieuDe = new Label();
+            lblMoTa = new Label();
+            lblSoA = new Label();
+            lblSoB = new Label();
+            txtSoA = new TextBox();
+            txtSoB = new TextBox();
+            btnTinhTong = new Button();
+            btnLamMoi = new Button();
+            btnThoat = new Button();
+            lblNhanKetQua = new Label();
+            lblKetQua = new Label();
+            lblPhepTinh = new Label();
+            pnlKetQua = new Panel();
+            pnlHeader = new Panel();
+            pnlKetQua.SuspendLayout();
+            pnlHeader.SuspendLayout();
+            SuspendLayout();
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(245, 248, 252);
+            ClientSize = new Size(720, 590);
+            MinimumSize = new Size(650, 560);
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "BaiTH2_1 - Ứng dụng tính tổng hai số";
+            Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            // 
+            // pnlHeader
+            // 
+            pnlHeader.BackColor = Color.FromArgb(0, 120, 180);
+            pnlHeader.Controls.Add(lblTieuDe);
+            pnlHeader.Controls.Add(lblMoTa);
+            pnlHeader.Dock = DockStyle.Top;
+            pnlHeader.Height = 125;
+            // 
+            // lblTieuDe
+            // 
+            lblTieuDe.AutoSize = false;
+            lblTieuDe.ForeColor = Color.White;
+            lblTieuDe.Font = new Font("Segoe UI", 21F, FontStyle.Bold);
+            lblTieuDe.Location = new Point(28, 22);
+            lblTieuDe.Size = new Size(660, 45);
+            lblTieuDe.Text = "ỨNG DỤNG TÍNH TỔNG";
+            // 
+            // lblMoTa
+            // 
+            lblMoTa.AutoSize = false;
+            lblMoTa.ForeColor = Color.FromArgb(225, 242, 250);
+            lblMoTa.Font = new Font("Segoe UI", 10.5F);
+            lblMoTa.Location = new Point(31, 73);
+            lblMoTa.Size = new Size(650, 28);
+            lblMoTa.Text = "BaiTH2_1 | Thiết kế giao diện tính tổng hai số";
+            // 
+            // lblSoA
+            // 
+            lblSoA.AutoSize = true;
+            lblSoA.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            lblSoA.ForeColor = Color.FromArgb(45, 55, 72);
+            lblSoA.Location = new Point(65, 169);
+            lblSoA.Text = "Nhập số thứ nhất (A)";
+            // 
+            // txtSoA
+            // 
+            txtSoA.BorderStyle = BorderStyle.FixedSingle;
+            txtSoA.Font = new Font("Segoe UI", 13F);
+            txtSoA.Location = new Point(68, 201);
+            txtSoA.Size = new Size(580, 36);
+            txtSoA.PlaceholderText = "Ví dụ: 12 hoặc 12,5";
+            txtSoA.KeyDown += txtSo_KeyDown;
+            // 
+            // lblSoB
+            // 
+            lblSoB.AutoSize = true;
+            lblSoB.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            lblSoB.ForeColor = Color.FromArgb(45, 55, 72);
+            lblSoB.Location = new Point(65, 258);
+            lblSoB.Text = "Nhập số thứ hai (B)";
+            // 
+            // txtSoB
+            // 
+            txtSoB.BorderStyle = BorderStyle.FixedSingle;
+            txtSoB.Font = new Font("Segoe UI", 13F);
+            txtSoB.Location = new Point(68, 290);
+            txtSoB.Size = new Size(580, 36);
+            txtSoB.PlaceholderText = "Ví dụ: 8 hoặc 8,5";
+            txtSoB.KeyDown += txtSo_KeyDown;
+            // 
+            // btnTinhTong
+            // 
+            btnTinhTong.BackColor = Color.FromArgb(0, 120, 180);
+            btnTinhTong.FlatAppearance.BorderSize = 0;
+            btnTinhTong.FlatStyle = FlatStyle.Flat;
+            btnTinhTong.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            btnTinhTong.ForeColor = Color.White;
+            btnTinhTong.Location = new Point(68, 357);
+            btnTinhTong.Size = new Size(210, 48);
+            btnTinhTong.Text = "TÍNH TỔNG";
+            btnTinhTong.UseVisualStyleBackColor = false;
+            btnTinhTong.Click += btnTinhTong_Click;
+            // 
+            // btnLamMoi
+            // 
+            btnLamMoi.BackColor = Color.FromArgb(226, 232, 240);
+            btnLamMoi.FlatAppearance.BorderSize = 0;
+            btnLamMoi.FlatStyle = FlatStyle.Flat;
+            btnLamMoi.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            btnLamMoi.ForeColor = Color.FromArgb(45, 55, 72);
+            btnLamMoi.Location = new Point(294, 357);
+            btnLamMoi.Size = new Size(160, 48);
+            btnLamMoi.Text = "LÀM MỚI";
+            btnLamMoi.UseVisualStyleBackColor = false;
+            btnLamMoi.Click += btnLamMoi_Click;
+            // 
+            // btnThoat
+            // 
+            btnThoat.BackColor = Color.FromArgb(220, 70, 70);
+            btnThoat.FlatAppearance.BorderSize = 0;
+            btnThoat.FlatStyle = FlatStyle.Flat;
+            btnThoat.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            btnThoat.ForeColor = Color.White;
+            btnThoat.Location = new Point(470, 357);
+            btnThoat.Size = new Size(178, 48);
+            btnThoat.Text = "THOÁT";
+            btnThoat.UseVisualStyleBackColor = false;
+            btnThoat.Click += btnThoat_Click;
+            // 
+            // pnlKetQua
+            // 
+            pnlKetQua.BackColor = Color.White;
+            pnlKetQua.BorderStyle = BorderStyle.FixedSingle;
+            pnlKetQua.Controls.Add(lblPhepTinh);
+            pnlKetQua.Controls.Add(lblKetQua);
+            pnlKetQua.Controls.Add(lblNhanKetQua);
+            pnlKetQua.Location = new Point(68, 433);
+            pnlKetQua.Size = new Size(580, 112);
+            // 
+            // lblNhanKetQua
+            // 
+            lblNhanKetQua.AutoSize = true;
+            lblNhanKetQua.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblNhanKetQua.ForeColor = Color.FromArgb(100, 116, 139);
+            lblNhanKetQua.Location = new Point(18, 12);
+            lblNhanKetQua.Text = "KẾT QUẢ";
+            // 
+            // lblKetQua
+            // 
+            lblKetQua.AutoSize = false;
+            lblKetQua.Font = new Font("Segoe UI", 22F, FontStyle.Bold);
+            lblKetQua.ForeColor = Color.FromArgb(0, 120, 180);
+            lblKetQua.Location = new Point(18, 34);
+            lblKetQua.Size = new Size(540, 42);
+            lblKetQua.Text = "Chưa có kết quả";
+            // 
+            // lblPhepTinh
+            // 
+            lblPhepTinh.AutoSize = false;
+            lblPhepTinh.Font = new Font("Segoe UI", 9F);
+            lblPhepTinh.ForeColor = Color.FromArgb(100, 116, 139);
+            lblPhepTinh.Location = new Point(20, 78);
+            lblPhepTinh.Size = new Size(540, 23);
+            lblPhepTinh.Text = "Nhập hai số rồi nhấn TÍNH TỔNG";
+            // 
+            // Add controls
+            // 
+            Controls.Add(pnlKetQua);
+            Controls.Add(btnThoat);
+            Controls.Add(btnLamMoi);
+            Controls.Add(btnTinhTong);
+            Controls.Add(txtSoB);
+            Controls.Add(lblSoB);
+            Controls.Add(txtSoA);
+            Controls.Add(lblSoA);
+            Controls.Add(pnlHeader);
+            pnlKetQua.ResumeLayout(false);
+            pnlKetQua.PerformLayout();
+            pnlHeader.ResumeLayout(false);
+            ResumeLayout(false);
+            PerformLayout();
+        }
+    }
+}
